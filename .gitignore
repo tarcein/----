@@ -3,3 +3,4 @@ front/dist/
 back/.gradle/
 back/.gradle-user-home/
 back/build/
+back/src/main/resources/application.yml
